@@ -1,0 +1,80 @@
+topic_one_opening:
+  description: >
+    Debate the first tournament topic: {topic_1}.
+    Present the strongest opening argument for your assigned side and set up the
+    key conflict for the round.
+  expected_output: >
+    A markdown debate opening with a clear thesis, structured arguments, and
+    persuasive evidence.
+  agent: debater_alpha
+  markdown: true
+  output_file: output/debates/topic-1/opening.md
+
+topic_one_rebuttal:
+  description: >
+    Respond to the first tournament topic: {topic_1}.
+    Counter the opening position, highlight weaknesses, and escalate the round with
+    a sharp rebuttal.
+  expected_output: >
+    A markdown rebuttal that directly responds to the opening argument.
+  agent: debater_beta
+  markdown: true
+  output_file: output/debates/topic-1/rebuttal.md
+
+topic_one_verdict:
+  description: >
+    Judge the first debate on {topic_1}.
+    Compare the opening and rebuttal, declare the winner, and explain the decision
+    clearly. Identify the finalist who advances to the championship round.
+  expected_output: >
+    A markdown verdict with scores, reasoning, and the advancing finalist.
+  agent: judge
+  markdown: true
+  output_file: output/debates/topic-1/result.md
+
+topic_two_opening:
+  description: >
+    Debate the second tournament topic: {topic_2}.
+    Present the strongest opening argument for your assigned side and define the
+    major stakes of the round.
+  expected_output: >
+    A markdown debate opening with a clear thesis, structured arguments, and
+    persuasive evidence.
+  agent: debater_gamma
+  markdown: true
+  output_file: output/debates/topic-2/opening.md
+
+topic_two_rebuttal:
+  description: >
+    Respond to the second tournament topic: {topic_2}.
+    Counter the opening position, highlight weaknesses, and escalate the round with
+    a sharp rebuttal.
+  expected_output: >
+    A markdown rebuttal that directly responds to the opening argument.
+  agent: debater_delta
+  markdown: true
+  output_file: output/debates/topic-2/rebuttal.md
+
+topic_two_verdict:
+  description: >
+    Judge the second debate on {topic_2}.
+    Compare the opening and rebuttal, declare the winner, and explain the decision
+    clearly. Identify the finalist who advances to the championship round.
+  expected_output: >
+    A markdown verdict with scores, reasoning, and the advancing finalist.
+  agent: judge
+  markdown: true
+  output_file: output/debates/topic-2/result.md
+
+championship_round:
+  description: >
+    Using the results of the first two debates, identify the two winning finalists
+    and stage the championship debate on {topic_3}.
+    Write a full back-and-forth final round between the finalists and conclude with
+    the tournament champion.
+  expected_output: >
+    A markdown championship debate transcript with a final winner and a concise
+    tournament summary.
+  agent: judge
+  markdown: true
+  output_file: output/debates/championship/final.md
